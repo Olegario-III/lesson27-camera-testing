@@ -23,3 +23,20 @@ A simple and functional web camera application built with React. Allows users to
 2. Install dependencies:
    ```bash
    npm install
+
+## 📝 Code Highlights
+
+Safe camera stream management with cleanup
+Canvas-based screenshot from video element
+Converting canvas to base64 image (toDataURL)
+
+## 📌 Project Purpose
+This project demonstrates:
+
+Working with browser media devices
+Using useRef to access DOM elements
+Canvas manipulation in React
+Proper resource cleanup with useEffect
+
+
+Learning Project | Built with ❤️ using React
